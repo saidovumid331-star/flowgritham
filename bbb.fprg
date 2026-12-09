@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bbb"/>
+        <attribute name="authors" value="Jasurbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-02 03:48:01 "/>
+        <attribute name="created" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTEtMDI7IjAyOjU0OjQxICI7MzAyMw=="/>
+        <attribute name="edited" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTEtMDI7IjAzOjQ4OjAxICI7MTszMTMx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;son kiriting&quot;" newline="True"/>
+            <declare name="son" type="Real" array="False" size=""/>
+            <input variable="son"/>
+            <declare name="ishora" type="Real" array="False" size=""/>
+            <assign variable="ishora" expression="Sgn(son)"/>
+            <declare name="natija" type="String" array="False" size=""/>
+            <if expression="ishora = 1">
+                <then>
+                    <assign variable="natija" expression="&quot;ushbu son musbat&quot;"/>
+                </then>
+                <else>
+                    <if expression="ishora = 0">
+                        <then>
+                            <assign variable="natija" expression="&quot;ushbu son 0 ga teng&quot;"/>
+                        </then>
+                        <else>
+                            <assign variable="natija" expression="&quot;ushbu son manfiy&quot;"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="natija" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
