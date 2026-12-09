@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bggbg"/>
+        <attribute name="authors" value="Jasurbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-04 03:33:19 "/>
+        <attribute name="created" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTEtMDI7IjAzOjUwOjI2ICI7MzAyMw=="/>
+        <attribute name="edited" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTEtMDQ7IjAzOjMzOjE5ICI7MzszMTM4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yosh, staj, kredittarixi, muddat" type="Integer" array="False" size=""/>
+            <declare name="oylikdaromad, kreditsumma, oyliktolov, stavka, jami" type="Real" array="False" size=""/>
+            <output expression="&quot;isminggiz&quot;" newline="True"/>
+            <output expression="&quot;oylik daromadinggiz qancha&quot;" newline="True"/>
+            <input variable="oylikdaromad"/>
+            <output expression="&quot;stajinggiz&quot;" newline="True"/>
+            <input variable="staj"/>
+            <output expression="&quot;kredit tarixi&quot;" newline="True"/>
+            <input variable="kredittarixi"/>
+            <output expression="&quot;kredit summa&quot;" newline="True"/>
+            <input variable="kreditsumma"/>
+            <output expression="&quot;muddat&quot;" newline="True"/>
+            <input variable="muddat"/>
+            <output expression="&quot;yoshinggiz&quot;" newline="True"/>
+            <declare name="yoshingiz" type="Boolean" array="False" size=""/>
+            <if expression="&quot;yosh&lt;21 or yosh &gt;60&quot;">
+                <then>
+                    <output expression="&quot;rad etiladi:yoshmos emas&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="oyliktolov" expression="&quot;kredit summasi/muddat&quot;"/>
+                </else>
+            </if>
+            <if expression="oyliktolov &gt;(oylikdaromad*0.5)">
+                <then>
+                    <output expression="&quot;rad etildi:yuki yuqori&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="kredittarixi == 3">
+                <then>
+                    <output expression="&quot;rad etildi:kredit tarixi yomon&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="kredittarixi == 0 and staj &lt; 2">
+                <then>
+                    <output expression="&quot;rad etildi:tarix va staj yetarli emas&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="kredittarixi == 1">
+                        <then>
+                            <if expression="staj&gt;=5">
+                                <then>
+                                    <assign variable="stavka" expression="18"/>
+                                </then>
+                                <else>
+                                    <if expression="staj&gt;=5">
+                                        <then/>
+                                        <else>
+                                            <assign variable="stavka" expression="21"/>
+                                            <if expression="kredittarixi == 2">
+                                                <then>
+                                                    <if expression="oylikdaromad &gt;= 10000000">
+                                                        <then>
+                                                            <assign variable="stavka" expression="24"/>
+                                                        </then>
+                                                        <else>
+                                                            <assign variable="stavka" expression="27"/>
+                                                            <assign variable="stavka" expression="30"/>
+                                                        </else>
+                                                    </if>
+                                                </then>
+                                                <else/>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </then>
+                        <else/>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
