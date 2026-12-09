@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bobur bobur 530"/>
+        <attribute name="authors" value="Jasurbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-30 03:23:35 "/>
+        <attribute name="created" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTAtMzA7IjAzOjAxOjU1ICI7MzAyMQ=="/>
+        <attribute name="edited" value="SmFzdXJiZWs7REVTS1RPUC03MDRLTUk0OzIwMjYtMTAtMzA7IjAzOjIzOjM1ICI7MTszMTMx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;welcome to flowgritham&quot;" newline="True"/>
+            <output expression="&quot; please enter your name &quot;" newline="True"/>
+            <declare name="name" type="String" array="False" size=""/>
+            <input variable="name"/>
+            <output expression="welcome&quot;&amp;name&amp;&quot; &quot;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
